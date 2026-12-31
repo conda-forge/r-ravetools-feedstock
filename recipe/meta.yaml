@@ -3,7 +3,7 @@
 
 package:
   name: r-ravetools
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 9b897bc4b4a7f21fdc49ae5067423f3e1c06351047ac061a283bf2b6f5034e1f
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
